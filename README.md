@@ -1,8 +1,6 @@
 # 🤖 AutoGen RefactorBuddy
 **Multi-Agent AI Code Refactoring System**
 
-🌐 **See the Live Application**: [https://ai-refactor-buddy.vercel.app/](https://ai-refactor-buddy.vercel.app/)
-
 > **Your virtual refactoring team for GitHub repos. Four AI agents collaborate to analyze, refactor, review, and verify code changes—delivering safe, structured patches with full transparency.** ⚡
 
 ---
@@ -184,5 +182,4 @@ MIT License - feel free to use this project for learning and inspiration.
 
 Built with ❤️ using React 19.2, Next.js 15, FastAPI, AutoGen, and OpenAI
 
-[Live Demo](https://ai-refactor-buddy.vercel.app/)
 </div>
